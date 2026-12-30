@@ -1,0 +1,7 @@
+torch>=2.0
+numpy>=1.24
+pandas>=2.0
+h5py>=3.9
+matplotlib>=3.7
+# MOMENT is installed from source; see the README.
+# pip install git+https://github.com/moment-timeseries-foundation-model/moment.git
